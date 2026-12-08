@@ -61,7 +61,7 @@ This erases local data (photos, downloads, app data, settings) and may ask for t
 
 ## 4. 📦 Installing Aurora Store
 
-1. Download the Aurora Store APK.
+1. Download the Aurora Store APK. (From Chrome Browser)
 2. Install it (you may need to allow "install unknown apps" for your browser or file manager when prompted).
 3. Open it and choose **Anonymous** sign-in (no Google account needed).
 4. Use it to search for and download apps.

@@ -1,6 +1,6 @@
 # 📱 Lava S91 Tablet Guide
 
-A simple, plain-language guide to factory reset, first-time setup, disabling the Play Store, installing Aurora Store, and changing the wallpaper on a Lava S91 tablet.
+A simple guide to factory reset, first-time setup, disabling the Play Store, installing Aurora Store, and changing the wallpaper on a Lava S91 tablet.
 
 > **Before you start:** Only do this on a tablet you own, or one you have clear permission to modify. If the tablet was issued by a school, government department, or employer, check with its administrator first — a factory reset can trigger account checks, erase local data, and some steps below may not be allowed under that organization's policy.
 

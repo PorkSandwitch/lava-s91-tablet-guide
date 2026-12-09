@@ -144,7 +144,9 @@ Now that the tablet is running in Safe Mode, complete the initial Android setup.
 2. Navigate to **Apps → See all apps → Google Play Store**.
 3. Check the available button.
 
-If it displays **Enable**, the Play Store is currently disabled.
+If it displays **Enable**, the Play Store is currently disabled. It should look like this:
+
+![Google Play Store app info showing the Enable button, meaning it is disabled](screenshots/07-play-store-disabled.png)
 
 > [!TIP]
 > Complete this step as quickly as possible after reaching the home screen. Keep Wi-Fi turned off while configuring the tablet.

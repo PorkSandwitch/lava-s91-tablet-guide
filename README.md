@@ -1,101 +1,244 @@
-<div align="center">
+# 📱 Lava S91 Tablet — Setup & Customization Guide
 
-# 📱 Lava S91 Tablet Guide
+A step-by-step guide to resetting, setting up, and customizing the Lava S91 tablet. This guide covers factory reset, entering Safe Mode before initial setup, disabling the Google Play Store, enabling Developer Options, installing Aurora Store, and changing your wallpaper.
 
-A simple guide to factory reset, first-time setup, disabling the Play Store, installing Aurora Store, and changing the wallpaper on a Lava S91 tablet.
-
-![Device](https://img.shields.io/badge/Device-Lava_S91-blue?style=flat-square)
-![Tool](https://img.shields.io/badge/Tool-Aurora_Store-orange?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Tested-success?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-pink?style=flat-square)
-
-</div>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Device-Lava%20S91-blue?style=flat-square](https://img.shields.io/badge/Device-Lava%20S91-blue?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Android-Tablet-green?style=flat-square](https://img.shields.io/badge/Android-Tablet-green?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Alternative%20Store-Aurora%20Store-orange?style=flat-square](https://img.shields.io/badge/Alternative%20Store-Aurora%20Store-orange?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Status-Tested-success?style=flat-square](https://img.shields.io/badge/Status-Tested-success?style=flat-square)" />   \<img src="[https://img.shields.io/badge/License-MIT-pink?style=flat-square](https://img.shields.io/badge/License-MIT-pink?style=flat-square)" /> \</p>
 
 ---
 
-> **⚠️ Simple warning:** These steps were tested on one Lava S91 tablet, but **they may not work on your device.** Menu names, button combinations, and behavior can vary by firmware and Android version. Follow this guide at your own risk.
+> [!WARNING]
+> **Read before proceeding**
+>
+> These instructions were tested on one Lava S91 tablet. Results may vary depending on firmware and Android version. Follow this guide at your own risk.
+>
+> Only modify devices you own or have permission to administer. If your tablet was issued by an organization, consult its administrator before resetting or changing its configuration.
 
-> **Before you start:** Only do this on a tablet you own, or one you have clear permission to modify. If the tablet was issued by a school, government department, or employer, check with its administrator first — a factory reset can trigger account checks, erase local data, and some steps below may not be allowed under that organization's policy.
+## 📋 What You'll Accomplish
 
----
-
-## ⚠️ Read this first — why we disable the Play Store
-
-After the reset, **we need to disable the Play Store before doing anything else.** Here's why, in plain terms:
-
-- When a tablet is set up with a Google account, the Play Store can **automatically download "admin apps"** — management or device-control apps that an organization (school, employer, etc.) uses to lock down or monitor the tablet.
-- These apps can install themselves in the background without you tapping anything, and once they're on, they can restrict what you're allowed to do.
-- **Disabling the Play Store stops those apps from being installed automatically**, so you stay in control of the tablet.
-- You'll use **Aurora Store** instead to download the apps you actually want.
-
-So the order is: **reset → setup → turn off Wi-Fi/Hotspot at the home screen → disable Play Store → install Aurora Store.** Don't skip ahead.
-
----
-
-## 1. 🔄 Factory reset
-
-1. Power off the tablet.
-2. Boot into the recovery menu:
-   - **Hold Volume Up + Power** together for **20–30 seconds** until the recovery menu appears.
-3. In recovery, use the buttons to navigate:
-   - **Volume Up / Volume Down** = move up and down
-   - **Power button** = select
-4. Select **Wipe data / clear data** (may be worded **Wipe data / factory reset**).
-5. Confirm, then select **Reboot**.
-
-This erases local data (photos, downloads, app data, settings) and may ask for the Google account previously linked to the device (Factory Reset Protection).
+- Perform a factory reset.
+- Boot into Safe Mode before initial Android setup.
+- Complete the initial Android setup while in Safe Mode.
+- Disable the Google Play Store.
+- Enable Developer Options and USB Debugging.
+- Restart into normal Android mode.
+- Install Aurora Store.
+- Customize your wallpaper.
 
 ---
 
-## 2. 🚀 First-time setup & bypassing registration
+## 1. 🔄 Factory Reset
 
-1. Wait for Android to boot.
-2. Tap **Start** on the welcome screen.
-3. Follow the setup prompts.
-4. Connect to Wi-Fi (or your Hotspot) when asked.
-5. Let setup finish. 
-6. **The Bypass:** As soon as the device registration app appears, and you are able to swipe up to reach the home screen, **try to quickly swipe up to go to the home screen.** This bypasses the registration lock.
-7. **Immediately turn off your Wi-Fi and Hotspot** the moment you reach the home screen. (Swipe down from the top of the screen and tap the Wi-Fi/Hotspot icons to switch them off). This stops anything from downloading in the background.
+First, we'll perform a clean factory reset.
+
+1. Completely power off the tablet.
+2. Press and hold **Volume Up + Power** simultaneously.
+3. Once the Lava logo appears, **keep pressing and holding the Volume button** until the recovery screen appears.
+4. Use the volume buttons to navigate:
+   - **Volume Up / Down:** Navigate.
+   - **Power:** Select.
+5. Select **Wipe data / Factory reset** (the wording may differ).
+6. Confirm the operation.
+7. Once completed, select **Reboot system now**.
+
+The tablet will restart.
+
+> [!CAUTION]
+> A factory reset permanently erases locally stored data. Back up anything important beforehand. It may also trigger Factory Reset Protection (FRP), requiring the previously associated Google account.
+
+## 2. 🛡️ Boot into Safe Mode
+
+> [!IMPORTANT]
+> **Enter Safe Mode before starting the initial Android setup.**
+>
+> Do not complete the initial setup in normal mode. We need to enter Safe Mode first.
+
+After the factory reset and first reboot:
+
+1. Wait for the tablet to start.
+2. Press and hold the **Power button** until the power menu appears.
+3. You should see options such as:
+   - Emergency
+   - Restart
+   - Power off
+4. **Press and hold the Restart option** on the screen.
+5. A confirmation message should appear asking whether you want to reboot into Safe Mode.
+6. Tap **OK**.
+7. Wait for the tablet to restart.
+
+**Verify Safe Mode:**
+
+Look at the bottom-left corner of the screen.
+
+You should see:
+
+`Safe mode`
+
+If this label is visible, you've successfully entered Safe Mode.
+
+## 3. 🚀 Initial Android Setup (Safe Mode)
+
+Now that the tablet is running in Safe Mode, complete the initial Android setup.
+
+1. Tap **Start** on the welcome screen.
+2. Follow the initial setup instructions.
+3. Connect to your Wi-Fi network or mobile hotspot when requested.
+4. Continue through the setup screens.
+5. Complete the setup and wait until the home screen appears.
+
+> [!IMPORTANT]
+> **The moment you reach the home screen, immediately turn OFF Wi-Fi!**
+>
+> 1. Swipe down from the top of the screen.
+> 2. Open Quick Settings.
+> 3. Turn off Wi-Fi.
+>
+> Do this as quickly as possible to prevent unnecessary background downloads.
+
+## 4. 📴 Disable Google Play Store
+
+**Do this immediately after turning off Wi-Fi. Don't delay this step.**
+
+1. Open the app drawer.
+2. Locate **Google Play Store**.
+3. Long-press its icon.
+4. Select **App info**.
+5. Tap **Disable** or **Disable app**, if available.
+6. Confirm your selection.
+
+**Verify that it worked:**
+
+1. Open Settings.
+2. Navigate to **Apps → See all apps → Google Play Store**.
+3. Check the available button.
+
+If it displays **Enable**, the Play Store is currently disabled.
+
+> [!TIP]
+> Complete this step as quickly as possible after reaching the home screen. Keep Wi-Fi turned off while configuring the tablet.
+
+> [!NOTE]
+> Safe Mode temporarily disables third-party applications. Disabling the Play Store does not remove Google Play Services, organizational device management, or guarantee that applications cannot be installed through other mechanisms.
+
+## 5. ⚙️ Enable Developer Options & USB Debugging
+
+After successfully disabling the Play Store, you can configure Developer Options.
+
+**Enable Developer Options:**
+
+1. Open Settings.
+2. Navigate to **About tablet**.
+3. Locate **Build number**.
+4. Tap Build number repeatedly (usually seven times).
+5. Enter your PIN or password if requested.
+6. Wait for the confirmation that Developer Options are enabled.
+
+**Enable USB Debugging (Optional):**
+
+1. Return to Settings.
+2. Open **System → Developer options** (the location may vary).
+3. Find **USB debugging**.
+4. Turn it on.
+5. Confirm the prompt.
+
+USB Debugging allows you to connect the tablet to a computer using ADB.
+
+> [!TIP]
+> Only enable USB Debugging when needed. Avoid authorizing unfamiliar computers and disable it when you're finished.
+
+## 6. 🔁 Restart the Tablet
+
+Once you've finished configuring everything:
+
+1. Press and hold the Power button.
+2. Select Restart.
+3. Allow Android to boot normally.
+
+The tablet should now exit Safe Mode.
+
+Check that the **Safe mode** label is no longer visible in the bottom-left corner.
+
+You're ready to install your applications!
+
+## 7. 📦 Install Aurora Store
+
+Aurora Store is an alternative client for accessing applications available through Google Play.
+
+**Installation:**
+
+1. Open Chrome or another browser.
+
+2. Visit the official Aurora Store project:
+
+   [https://auroraoss.com/](https://auroraoss.com/)
+
+3. Download the latest available APK from an official source.
+
+4. Open the downloaded APK.
+
+5. If prompted, allow your browser to install unknown applications.
+
+6. Complete the installation.
+
+7. Open Aurora Store.
+
+8. Select **Anonymous** sign-in if you don't want to sign in with a Google account.
+
+You can now browse and download supported applications through Aurora Store.
+
+> [!IMPORTANT]
+> Aurora Store is not a complete replacement for Google Play Services. Some applications may require Google Play Services, Google account authentication, licensed purchases, or other Google components to function correctly.
+
+## 8. 🖼️ Change the Wallpaper
+
+Let's personalize the tablet.
+
+1. Open your Photos or Gallery application.
+2. Select the image you want to use.
+3. Open the image options.
+4. Navigate to **Wallpaper & style** or **Set as wallpaper**.
+5. Select **Change wallpaper** if prompted.
+6. Choose **By photos**.
+7. Select your preferred image.
+8. Preview and adjust it.
+9. Choose one of the following:
+   - Home screen
+   - Lock screen
+   - Home screen and lock screen
+
+That's it! Your wallpaper is now customized.
 
 ---
 
-## 3. 📴 Disable the Play Store
+## ⚠️ Important Disclaimers
 
-**Do this right after you reach the home screen.**
+**1. Data Loss**
 
-1. Find the **Play Store** app in your app drawer or on the home screen.
-2. **Long-press** the Play Store icon until a menu appears.
-3. Tap **App info** (sometimes shown as an "i" in a circle).
-4. Tap **Disable** (or **Disable now**), then confirm.
-5. Check that it worked: go to **Settings → Apps → Play Store** and confirm it now shows **Enable** (meaning it's disabled). If it still shows "Disable," repeat step 4.
+Factory resetting permanently deletes locally stored data. Always back up important files before proceeding.
 
-> **Why this matters:** With the Play Store disabled, it can't silently pull in admin/management apps. You're now free to install apps your own way.
+**2. Google Play Store**
 
----
+Disabling the Play Store does not disable Google Play Services or remove organizational device management. It also does not guarantee that applications cannot be installed through other methods.
 
-## 4. 📦 Installing Aurora Store
+**3. Aurora Store Limitations**
 
-1. Download the Aurora Store APK.(From Chrome Browser)
-2. Install it (you may need to allow "install unknown apps" for your browser or file manager when prompted).
-3. Open it and choose **Anonymous** sign-in (no Google account needed).
-4. Use it to search for and download apps.
+Aurora Store does not provide every feature of the official Play Store. Paid applications, certain Google-dependent applications, and some account-based services may not work as expected.
 
----
+**4. Developer Options**
 
-## 5. 🖼️ Changing the wallpaper
+Developer Options and USB Debugging are advanced Android features. Incorrect use can affect device security and stability.
 
-1. Open an image in your photo app (Photos, if no separate Gallery app is installed).
-2. Go to **Wallpaper & style**.
-3. Tap **Change wallpaper**.
-4. Choose **By photos**.
-5. Pick your image and preview it.
-6. Select **Home screen**, or **Home screen and lock screen**.
+**5. Device Authorization**
+
+Only follow these instructions on a device you own or are authorized to modify. Do not use them to evade school, workplace, or government device-management policies.
+
+**6. No Warranty**
+
+This guide is provided for educational purposes. Firmware updates, Android versions, and manufacturer changes may affect the steps described here. There is no guarantee that every procedure will work on every Lava S91 tablet.
 
 ---
 
-## 📌 Disclaimers
+## ❤️ Credits
 
-1. **Data loss:** A factory reset erases local data. Back up anything important first.
-2. **No Play Store / no Google account on Aurora:** Using Aurora Store in anonymous mode means you won't be signing into a Google account through it, and it is not a substitute for the Play Store — some apps, purchases, and Google services tied to a signed-in account won't be available through it.
-3. **Your device, your authorization:** Only do this on your own device or one you're authorized to modify. Managed/issued devices may have restrictions for a reason — check with the administrator before working around them.
-4. **No guarantees:** Menu names, button combos, and behavior can vary by firmware/Android version. Results aren't guaranteed.
+Guide written and maintained by the community.
+
+If you find an incorrect step or have a suggestion, feel free to open an issue or contribute an improvement.

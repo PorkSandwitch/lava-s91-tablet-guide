@@ -1,34 +1,63 @@
-# 📱 Lava S91 Tablet — Setup & Customization Guide
+<div align="center">
 
-A step-by-step guide to resetting, setting up, and customizing the Lava S91 tablet. This guide covers factory reset, entering Safe Mode before initial setup, disabling the Google Play Store, enabling Developer Options, installing Aurora Store, and changing your wallpaper.
+# 📱 Lava S91 Tablet
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Device-Lava%20S91-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Android-Tablet-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/Alternative%20Store-Aurora%20Store-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Tested-success?style=flat-square" />
-  <img src="https://img.shields.io/badge/License-MIT-pink?style=flat-square" />
-</p>
+### Setup & Customization Guide
+
+*Factory reset → Safe Mode setup → Play Store off → Aurora Store → your own look.*
+
+<br>
+
+![Device](https://img.shields.io/badge/Device-Lava%20S91-2563eb?style=for-the-badge&logo=android&logoColor=white)
+![Android](https://img.shields.io/badge/Android-Tablet-3ddc84?style=for-the-badge&logo=android&logoColor=white)
+![Aurora Store](https://img.shields.io/badge/Store-Aurora%20Store-f97316?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Tested-22c55e?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-ec4899?style=for-the-badge)
+
+<br>
+
+[🔄 Reset](#1--factory-reset) •
+[🛡️ Safe Mode](#2-️-boot-into-safe-mode) •
+[🚀 Setup](#3--initial-android-setup-safe-mode) •
+[📴 Play Store](#4--disable-google-play-store) •
+[⚙️ Developer](#5-️-enable-developer-options--usb-debugging) •
+[📦 Aurora](#7--install-aurora-store) •
+[🖼️ Wallpaper](#8-️-change-the-wallpaper)
+
+</div>
 
 ---
 
 > [!WARNING]
 > **Read before proceeding**
 >
-> These instructions were tested on one Lava S91 tablet. Results may vary depending on firmware and Android version. Follow this guide at your own risk.
+> These instructions were tested on **one** Lava S91 tablet. Results may vary depending on firmware and Android version. Follow this guide at your own risk.
 >
 > Only modify devices you own or have permission to administer. If your tablet was issued by an organization, consult its administrator before resetting or changing its configuration.
 
-## 📋 What You'll Accomplish
+## ✨ What You'll Accomplish
 
-- Perform a factory reset.
-- Boot into Safe Mode before initial Android setup.
-- Complete the initial Android setup while in Safe Mode.
-- Disable the Google Play Store.
-- Enable Developer Options and USB Debugging.
-- Restart into normal Android mode.
-- Install Aurora Store.
-- Customize your wallpaper.
+```mermaid
+flowchart LR
+    A([🔄 Factory Reset]) --> B([🛡️ Safe Mode])
+    B --> C([🚀 Initial Setup])
+    C --> D([📴 Disable Play Store])
+    D --> E([⚙️ Developer Options])
+    E --> F([🔁 Restart])
+    F --> G([📦 Aurora Store])
+    G --> H([🖼️ Wallpaper])
+```
+
+| Step | Task | Goal |
+| :---: | :--- | :--- |
+| **1** | 🔄 Factory Reset | Start from a clean slate |
+| **2** | 🛡️ Boot into Safe Mode | Before the initial setup |
+| **3** | 🚀 Initial Android Setup | Complete it while in Safe Mode |
+| **4** | 📴 Disable Play Store | Right after Wi-Fi is turned off |
+| **5** | ⚙️ Developer Options | Plus optional USB Debugging |
+| **6** | 🔁 Restart | Back to normal mode |
+| **7** | 📦 Install Aurora Store | Your app store alternative |
+| **8** | 🖼️ Change Wallpaper | Make it yours |
 
 ---
 
@@ -38,31 +67,50 @@ First, we'll perform a clean factory reset.
 
 1. Completely power off the tablet.
 2. Press and hold **Volume Up + Power** simultaneously.
-3. Once the Lava logo appears, remove finger from power button **keep pressing and holding the Volume up button** until the boot mode menu appears.
+3. Once the Lava logo appears, remove your finger from the power button, **keep pressing and holding Volume Up** until the boot mode menu appears.
 
    The **Select Boot Mode** screen lists *Recovery Mode*, *Fastboot Mode* and *Normal Boot*. Press **Volume Up** to move the arrow (`<<<==`) to **Recovery Mode**, then press **Volume Down** to confirm.
 
-   ![Select Boot Mode screen](screenshots/01-select-boot-mode.png)
+   <p align="center">
+     <img src="screenshots/01-select-boot-mode.png" width="520" alt="Select Boot Mode screen"><br>
+     <sub><i>Select Boot Mode screen</i></sub>
+   </p>
 
 4. The **Android Recovery** screen will appear. Use the volume buttons to navigate:
-   - **Volume Up / Down:** Navigate.
-   - **Power:** Select.
 
-   ![Android Recovery menu](screenshots/02-android-recovery-menu.png)
+   | Button | Action |
+   | :--- | :--- |
+   | 🔼 / 🔽 **Volume Up / Down** | Navigate |
+   | ⏻ **Power** | Select |
+
+   <p align="center">
+     <img src="screenshots/02-android-recovery-menu.png" width="520" alt="Android Recovery menu"><br>
+     <sub><i>Android Recovery menu</i></sub>
+   </p>
 
 5. Select **Wipe data / Factory reset** (the wording may differ).
 
-   ![Wipe data / factory reset highlighted](screenshots/03-wipe-data-factory-reset.png)
+   <p align="center">
+     <img src="screenshots/03-wipe-data-factory-reset.png" width="520" alt="Wipe data / factory reset highlighted"><br>
+     <sub><i>Wipe data / factory reset highlighted</i></sub>
+   </p>
 
 6. Confirm the operation.
 7. Once completed, select **Reboot system now**.
 
-   ![Reboot system now highlighted in Android Recovery](screenshots/02-android-recovery-menu.png)
+   <p align="center">
+     <img src="screenshots/02-android-recovery-menu.png" width="520" alt="Reboot system now highlighted in Android Recovery"><br>
+     <sub><i>Reboot system now</i></sub>
+   </p>
 
 The tablet will restart.
 
 > [!CAUTION]
 > A factory reset permanently erases locally stored data. Back up anything important beforehand. It may also trigger Factory Reset Protection (FRP), requiring the previously associated Google account.
+
+<div align="right"><a href="#-lava-s91-tablet">⬆ back to top</a></div>
+
+---
 
 ## 2. 🛡️ Boot into Safe Mode
 
@@ -76,34 +124,48 @@ After the factory reset and first reboot:
 1. Wait for the tablet to start.
 2. Press and hold the **Power button** until the power menu appears.
 
-   ![Power menu with Emergency, Power off and Restart](screenshots/04-power-menu.png)
+   <p align="center">
+     <img src="screenshots/04-power-menu.png" width="320" alt="Power menu with Emergency, Power off and Restart"><br>
+     <sub><i>Power menu</i></sub>
+   </p>
 
 3. You should see options such as:
-   - Emergency
-   - Restart
-   - Power off
+   - 🚨 Emergency
+   - 🔁 Restart
+   - ⏻ Power off
 4. **Press and hold the Restart option** on the screen.
 
-   ![Press and hold Restart in the power menu](screenshots/04-power-menu.png)
+   <p align="center">
+     <img src="screenshots/04-power-menu.png" width="320" alt="Press and hold Restart in the power menu"><br>
+     <sub><i>Long-press <b>Restart</b></i></sub>
+   </p>
 
 5. A confirmation message should appear asking whether you want to reboot into Safe Mode.
 
-   ![Reboot to safe mode prompt](screenshots/05-reboot-to-safe-mode-prompt.png)
+   <p align="center">
+     <img src="screenshots/05-reboot-to-safe-mode-prompt.png" width="460" alt="Reboot to safe mode prompt"><br>
+     <sub><i>Reboot to safe mode prompt</i></sub>
+   </p>
 
 6. Tap **OK**.
 7. Wait for the tablet to restart.
 
-**Verify Safe Mode:**
+### ✅ Verify Safe Mode
 
-Look at the bottom-left corner of the screen.
-
-You should see:
+Look at the **bottom-left corner** of the screen. You should see:
 
 `Safe mode`
 
-![Safe mode label in the bottom-left corner of the Hello screen](screenshots/06-safe-mode-hello-screen.png)
+<p align="center">
+  <img src="screenshots/06-safe-mode-hello-screen.png" width="360" alt="Safe mode label in the bottom-left corner of the Hello screen"><br>
+  <sub><i>The "Safe mode" label in the bottom-left corner</i></sub>
+</p>
 
 If this label is visible, you've successfully entered Safe Mode.
+
+<div align="right"><a href="#-lava-s91-tablet">⬆ back to top</a></div>
+
+---
 
 ## 3. 🚀 Initial Android Setup (Safe Mode)
 
@@ -111,7 +173,10 @@ Now that the tablet is running in Safe Mode, complete the initial Android setup.
 
 1. Tap **Start** on the welcome screen.
 
-   ![Hello welcome screen with the Start button](screenshots/06-safe-mode-hello-screen.png)
+   <p align="center">
+     <img src="screenshots/06-safe-mode-hello-screen.png" width="360" alt="Hello welcome screen with the Start button"><br>
+     <sub><i>Welcome screen</i></sub>
+   </p>
 
 2. Follow the initial setup instructions.
 3. Connect to your Wi-Fi network or mobile hotspot when requested.
@@ -127,6 +192,10 @@ Now that the tablet is running in Safe Mode, complete the initial Android setup.
 >
 > Do this as quickly as possible to prevent unnecessary background downloads.
 
+<div align="right"><a href="#-lava-s91-tablet">⬆ back to top</a></div>
+
+---
+
 ## 4. 📴 Disable Google Play Store
 
 **Do this immediately after turning off Wi-Fi. Don't delay this step.**
@@ -138,7 +207,7 @@ Now that the tablet is running in Safe Mode, complete the initial Android setup.
 5. Tap **Disable** or **Disable app**, if available.
 6. Confirm your selection.
 
-**Verify that it worked:**
+### ✅ Verify that it worked
 
 1. Open Settings.
 2. Navigate to **Apps → See all apps → Google Play Store**.
@@ -146,7 +215,10 @@ Now that the tablet is running in Safe Mode, complete the initial Android setup.
 
 If it displays **Enable**, the Play Store is currently disabled. It should look like this:
 
-![Google Play Store app info showing the Enable button, meaning it is disabled](screenshots/07-play-store-disabled.png)
+<p align="center">
+  <img src="screenshots/07-play-store-disabled.png" width="420" alt="Google Play Store app info showing the Enable button, meaning it is disabled"><br>
+  <sub><i>The <b>Enable</b> button means the Play Store is disabled</i></sub>
+</p>
 
 > [!TIP]
 > Complete this step as quickly as possible after reaching the home screen. Keep Wi-Fi turned off while configuring the tablet.
@@ -154,11 +226,15 @@ If it displays **Enable**, the Play Store is currently disabled. It should look 
 > [!NOTE]
 > Safe Mode temporarily disables third-party applications. Disabling the Play Store does not remove Google Play Services, organizational device management, or guarantee that applications cannot be installed through other mechanisms.
 
+<div align="right"><a href="#-lava-s91-tablet">⬆ back to top</a></div>
+
+---
+
 ## 5. ⚙️ Enable Developer Options & USB Debugging
 
 After successfully disabling the Play Store, you can configure Developer Options.
 
-**Enable Developer Options:**
+### 🔓 Enable Developer Options
 
 1. Open Settings.
 2. Navigate to **About tablet**.
@@ -167,7 +243,7 @@ After successfully disabling the Play Store, you can configure Developer Options
 5. Enter your PIN or password if requested.
 6. Wait for the confirmation that Developer Options are enabled.
 
-**Enable USB Debugging (Optional):**
+### 🔌 Enable USB Debugging *(optional)*
 
 1. Return to Settings.
 2. Open **System → Developer options** (the location may vary).
@@ -180,6 +256,10 @@ USB Debugging allows you to connect the tablet to a computer using ADB.
 > [!TIP]
 > Only enable USB Debugging when needed. Avoid authorizing unfamiliar computers and disable it when you're finished.
 
+<div align="right"><a href="#-lava-s91-tablet">⬆ back to top</a></div>
+
+---
+
 ## 6. 🔁 Restart the Tablet
 
 Once you've finished configuring everything:
@@ -187,44 +267,42 @@ Once you've finished configuring everything:
 1. Press and hold the Power button.
 2. Select Restart.
 
-   ![Restart option in the power menu](screenshots/04-power-menu.png)
+   <p align="center">
+     <img src="screenshots/04-power-menu.png" width="320" alt="Restart option in the power menu"><br>
+     <sub><i>Tap <b>Restart</b></i></sub>
+   </p>
 
 3. Allow Android to boot normally.
 
-The tablet should now exit Safe Mode.
+The tablet should now exit Safe Mode. Check that the **Safe mode** label is no longer visible in the bottom-left corner.
 
-Check that the **Safe mode** label is no longer visible in the bottom-left corner.
+🎉 You're ready to install your applications!
 
-You're ready to install your applications!
+<div align="right"><a href="#-lava-s91-tablet">⬆ back to top</a></div>
+
+---
 
 ## 7. 📦 Install Aurora Store
 
 Aurora Store is an alternative client for accessing applications available through Google Play.
 
-**Installation:**
-
 1. Open Chrome or another browser.
-
-2. Visit the official Aurora Store project:
-
-   [https://auroraoss.com/](https://auroraoss.com/)
-
+2. Visit the official Aurora Store project: **[auroraoss.com](https://auroraoss.com/)**
 3. Download the latest available APK from an official source.
-
 4. Open the downloaded APK.
-
 5. If prompted, allow your browser to install unknown applications.
-
 6. Complete the installation.
-
 7. Open Aurora Store.
-
 8. Select **Anonymous** sign-in if you don't want to sign in with a Google account.
 
 You can now browse and download supported applications through Aurora Store.
 
 > [!IMPORTANT]
 > Aurora Store is not a complete replacement for Google Play Services. Some applications may require Google Play Services, Google account authentication, licensed purchases, or other Google components to function correctly.
+
+<div align="right"><a href="#-lava-s91-tablet">⬆ back to top</a></div>
+
+---
 
 ## 8. 🖼️ Change the Wallpaper
 
@@ -239,44 +317,81 @@ Let's personalize the tablet.
 7. Select your preferred image.
 8. Preview and adjust it.
 9. Choose one of the following:
-   - Home screen
-   - Lock screen
-   - Home screen and lock screen
 
-That's it! Your wallpaper is now customized.
+   | Option | Where it applies |
+   | :--- | :--- |
+   | 🏠 Home screen | Behind your apps |
+   | 🔒 Lock screen | When the tablet is locked |
+   | 🏠🔒 Home screen and lock screen | Both |
+
+**That's it! Your wallpaper is now customized.** 🎨
+
+<div align="right"><a href="#-lava-s91-tablet">⬆ back to top</a></div>
 
 ---
 
 ## ⚠️ Important Disclaimers
 
-**1. Data Loss**
+<details>
+<summary><b>1. 🗑️ Data Loss</b></summary>
+<br>
 
 Factory resetting permanently deletes locally stored data. Always back up important files before proceeding.
 
-**2. Google Play Store**
+</details>
+
+<details>
+<summary><b>2. 📴 Google Play Store</b></summary>
+<br>
 
 Disabling the Play Store does not disable Google Play Services or remove organizational device management. It also does not guarantee that applications cannot be installed through other methods.
 
-**3. Aurora Store Limitations**
+</details>
+
+<details>
+<summary><b>3. 📦 Aurora Store Limitations</b></summary>
+<br>
 
 Aurora Store does not provide every feature of the official Play Store. Paid applications, certain Google-dependent applications, and some account-based services may not work as expected.
 
-**4. Developer Options**
+</details>
+
+<details>
+<summary><b>4. ⚙️ Developer Options</b></summary>
+<br>
 
 Developer Options and USB Debugging are advanced Android features. Incorrect use can affect device security and stability.
 
-**5. Device Authorization**
+</details>
+
+<details>
+<summary><b>5. 🔐 Device Authorization</b></summary>
+<br>
 
 Only follow these instructions on a device you own or are authorized to modify. Do not use them to evade school, workplace, or government device-management policies.
 
-**6. No Warranty**
+</details>
+
+<details>
+<summary><b>6. 📄 No Warranty</b></summary>
+<br>
 
 This guide is provided for educational purposes. Firmware updates, Android versions, and manufacturer changes may affect the steps described here. There is no guarantee that every procedure will work on every Lava S91 tablet.
 
+</details>
+
 ---
+
+<div align="center">
 
 ## ❤️ Credits
 
-Guide written and maintained by the community.
+Guide written and maintained by Me.
 
-If you find an incorrect step or have a suggestion, feel free to open an issue or contribute an improvement.
+Found an incorrect step or have a suggestion? **Open an issue or contribute an improvement!**
+
+<br>
+
+⭐ *If this guide helped you, consider giving the repo a star.* ⭐
+
+</div>

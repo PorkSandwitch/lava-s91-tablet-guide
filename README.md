@@ -38,7 +38,7 @@ First, we'll perform a clean factory reset.
 
 1. Completely power off the tablet.
 2. Press and hold **Volume Up + Power** simultaneously.
-3. Once the Lava logo appears, **keep pressing and holding the Volume button** until the recovery screen appears.
+3. Once the Lava logo appears, remove finger from power button **keep pressing and holding the Volume up button** until the recovery screen appears.
 4. Use the volume buttons to navigate:
    - **Volume Up / Down:** Navigate.
    - **Power:** Select.

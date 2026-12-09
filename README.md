@@ -28,6 +28,11 @@
 
 ---
 
+> [!IMPORTANT]
+> **You will not be able to use the Google Play Store after following this guide.**
+>
+> The Play Store gets disabled in Step 4. Use **Aurora Store** instead (Step 7), which is a great alternative: it lets you browse and download apps from the Play catalog, with no Google account needed if you sign in anonymously.
+
 > [!WARNING]
 > **Read before proceeding**
 >
@@ -71,32 +76,40 @@ First, we'll perform a clean factory reset.
 
    The **Select Boot Mode** screen lists *Recovery Mode*, *Fastboot Mode* and *Normal Boot*. Press **Volume Up** to move the arrow (`<<<==`) to **Recovery Mode**, then press **Volume Down** to confirm.
 
+   > [!NOTE]
+   > The controls are **different on the next screen**:
+   > - **Select Boot Mode screen:** Volume Up = move, Volume Down = select.
+   > - **Inside Android Recovery:** Volume Up / Down = move, **Power = select**.
+
    <p align="center">
      <img src="screenshots/01-select-boot-mode.png" width="520" alt="Select Boot Mode screen"><br>
      <sub><i>Select Boot Mode screen</i></sub>
    </p>
 
-4. The **Android Recovery** screen will appear. Use the volume buttons to navigate:
+4. The **Android Recovery** screen will appear. On this screen you control everything with the **volume buttons**:
 
    | Button | Action |
    | :--- | :--- |
-   | 🔼 / 🔽 **Volume Up / Down** | Navigate |
-   | ⏻ **Power** | Select |
+   | 🔼 **Volume Up** | Move through the options (navigate) |
+   | 🔽 **Volume Down** | **Select** the highlighted option |
+
+   > [!NOTE]
+   > On this screen the **Volume buttons** are used to select, not the Power button.
 
    <p align="center">
      <img src="screenshots/02-android-recovery-menu.png" width="520" alt="Android Recovery menu"><br>
      <sub><i>Android Recovery menu</i></sub>
    </p>
 
-5. Select **Wipe data / Factory reset** (the wording may differ).
+5. Use **Volume Up / Down** to highlight **Wipe data / Factory reset**, then press **Power** to select it (the wording may differ).
 
    <p align="center">
      <img src="screenshots/03-wipe-data-factory-reset.png" width="520" alt="Wipe data / factory reset highlighted"><br>
      <sub><i>Wipe data / factory reset highlighted</i></sub>
    </p>
 
-6. Confirm the operation.
-7. Once completed, select **Reboot system now**.
+6. Confirm the operation the same way (**Volume Up / Down** to move, **Power** to select).
+7. Once completed, highlight **Reboot system now** with **Volume Up / Down** and select it with **Power**.
 
    <p align="center">
      <img src="screenshots/02-android-recovery-menu.png" width="520" alt="Reboot system now highlighted in Android Recovery"><br>
@@ -386,9 +399,10 @@ This guide is provided for educational purposes. Firmware updates, Android versi
 
 ## ❤️ Credits
 
-Guide written and maintained by Me.
+**Created, tested and written entirely by me.**
+Made with ❤️ by [@PorkSandwitch](https://github.com/PorkSandwitch)
 
-Found an incorrect step or have a suggestion? **Open an issue or contribute an improvement!**
+Found an incorrect step or have a suggestion? **Open an issue!**
 
 <br>
 

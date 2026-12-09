@@ -38,13 +38,26 @@ First, we'll perform a clean factory reset.
 
 1. Completely power off the tablet.
 2. Press and hold **Volume Up + Power** simultaneously.
-3. Once the Lava logo appears, remove finger from power button **keep pressing and holding the Volume up button** until the recovery screen appears.
-4. Use the volume buttons to navigate:
+3. Once the Lava logo appears, remove finger from power button **keep pressing and holding the Volume up button** until the boot mode menu appears.
+
+   The **Select Boot Mode** screen lists *Recovery Mode*, *Fastboot Mode* and *Normal Boot*. Press **Volume Up** to move the arrow (`<<<==`) to **Recovery Mode**, then press **Volume Down** to confirm.
+
+   ![Select Boot Mode screen](screenshots/01-select-boot-mode.png)
+
+4. The **Android Recovery** screen will appear. Use the volume buttons to navigate:
    - **Volume Up / Down:** Navigate.
    - **Power:** Select.
+
+   ![Android Recovery menu](screenshots/02-android-recovery-menu.png)
+
 5. Select **Wipe data / Factory reset** (the wording may differ).
+
+   ![Wipe data / factory reset highlighted](screenshots/03-wipe-data-factory-reset.png)
+
 6. Confirm the operation.
 7. Once completed, select **Reboot system now**.
+
+   ![Reboot system now highlighted in Android Recovery](screenshots/02-android-recovery-menu.png)
 
 The tablet will restart.
 
@@ -62,12 +75,21 @@ After the factory reset and first reboot:
 
 1. Wait for the tablet to start.
 2. Press and hold the **Power button** until the power menu appears.
+
+   ![Power menu with Emergency, Power off and Restart](screenshots/04-power-menu.png)
+
 3. You should see options such as:
    - Emergency
    - Restart
    - Power off
 4. **Press and hold the Restart option** on the screen.
+
+   ![Press and hold Restart in the power menu](screenshots/04-power-menu.png)
+
 5. A confirmation message should appear asking whether you want to reboot into Safe Mode.
+
+   ![Reboot to safe mode prompt](screenshots/05-reboot-to-safe-mode-prompt.png)
+
 6. Tap **OK**.
 7. Wait for the tablet to restart.
 
@@ -79,6 +101,8 @@ You should see:
 
 `Safe mode`
 
+![Safe mode label in the bottom-left corner of the Hello screen](screenshots/06-safe-mode-hello-screen.png)
+
 If this label is visible, you've successfully entered Safe Mode.
 
 ## 3. 🚀 Initial Android Setup (Safe Mode)
@@ -86,6 +110,9 @@ If this label is visible, you've successfully entered Safe Mode.
 Now that the tablet is running in Safe Mode, complete the initial Android setup.
 
 1. Tap **Start** on the welcome screen.
+
+   ![Hello welcome screen with the Start button](screenshots/06-safe-mode-hello-screen.png)
+
 2. Follow the initial setup instructions.
 3. Connect to your Wi-Fi network or mobile hotspot when requested.
 4. Continue through the setup screens.
@@ -157,6 +184,9 @@ Once you've finished configuring everything:
 
 1. Press and hold the Power button.
 2. Select Restart.
+
+   ![Restart option in the power menu](screenshots/04-power-menu.png)
+
 3. Allow Android to boot normally.
 
 The tablet should now exit Safe Mode.

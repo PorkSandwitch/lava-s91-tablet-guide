@@ -76,27 +76,24 @@ First, we'll perform a clean factory reset.
 
    The **Select Boot Mode** screen lists *Recovery Mode*, *Fastboot Mode* and *Normal Boot*. Press **Volume Up** to move the arrow (`<<<==`) to **Recovery Mode**, then press **Volume Down** to confirm.
 
-   The controls are **different on each screen**:
+   Controls on this screen:
 
-   | Screen | Move | Select |
-   | :--- | :--- | :--- |
-   | **Select Boot Mode** | 🔼 **Volume Up** | 🔽 **Volume Down** |
-   | **Android Recovery** (next screen) | 🔼 / 🔽 **Volume Up / Down** | ⏻ **Power** |
+   | Button | Action |
+   | :--- | :--- |
+   | 🔼 **Volume Up** | Move |
+   | 🔽 **Volume Down** | Select |
 
    <p align="center">
      <img src="screenshots/01-select-boot-mode.png" width="520" alt="Select Boot Mode screen"><br>
      <sub><i>Select Boot Mode screen</i></sub>
    </p>
 
-4. The **Android Recovery** screen will appear. On this screen you control everything with the **volume buttons**:
+4. The **Android Recovery** screen will appear. The controls are different here:
 
    | Button | Action |
    | :--- | :--- |
-   | 🔼 **Volume Up** | Move through the options (navigate) |
-   | 🔽 **Volume Down** | **Select** the highlighted option |
-
-   > [!NOTE]
-   > On this screen the **Volume buttons** are used to select, not the Power button.
+   | 🔼 / 🔽 **Volume Up / Down** | Move |
+   | ⏻ **Power** | Select |
 
    <p align="center">
      <img src="screenshots/02-android-recovery-menu.png" width="520" alt="Android Recovery menu"><br>

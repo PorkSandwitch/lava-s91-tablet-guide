@@ -2,7 +2,13 @@
 
 A step-by-step guide to resetting, setting up, and customizing the Lava S91 tablet. This guide covers factory reset, entering Safe Mode before initial setup, disabling the Google Play Store, enabling Developer Options, installing Aurora Store, and changing your wallpaper.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Device-Lava%20S91-blue?style=flat-square](https://img.shields.io/badge/Device-Lava%20S91-blue?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Android-Tablet-green?style=flat-square](https://img.shields.io/badge/Android-Tablet-green?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Alternative%20Store-Aurora%20Store-orange?style=flat-square](https://img.shields.io/badge/Alternative%20Store-Aurora%20Store-orange?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Status-Tested-success?style=flat-square](https://img.shields.io/badge/Status-Tested-success?style=flat-square)" />   \<img src="[https://img.shields.io/badge/License-MIT-pink?style=flat-square](https://img.shields.io/badge/License-MIT-pink?style=flat-square)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Device-Lava%20S91-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Android-Tablet-green?style=flat-square" />
+  <img src="https://img.shields.io/badge/Alternative%20Store-Aurora%20Store-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Tested-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/License-MIT-pink?style=flat-square" />
+</p>
 
 ---
 
